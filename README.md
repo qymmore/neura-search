@@ -167,6 +167,3 @@ I wanted to understand how modern AI search systems work beyond API usage — sp
 
 This project is a step toward building more advanced AI systems focused on search, retrieval, and user-facing AI tools.
 
-## Demo
-
-TBA
